@@ -87,7 +87,7 @@ Recognized by Claude Code (per the [Claude Code skills docs](https://code.claude
 | `when_to_use` | Extra trigger context, appended to `description` in the skill listing |
 | `argument-hint` | Autocomplete hint for expected arguments |
 | `arguments` | Named positional arguments for `$name` substitution (space-separated string or YAML list) |
-| `model` | Override model (full ID like claude-opus-4-6, alias: opus, sonnet, haiku, or `inherit`) |
+| `model` | Override model: any `/model` value (alias: fable, opus, sonnet, haiku, best, opusplan, opus[1m], sonnet[1m]; or a full ID like claude-opus-5-5), or `inherit` |
 | `effort` | Effort level: low, medium, high, xhigh, or max |
 | `disallowed-tools` | Tools removed while the skill is active (space- or comma-separated string, or YAML list) |
 | `context` | Run context ("fork" for sub-agent) |
