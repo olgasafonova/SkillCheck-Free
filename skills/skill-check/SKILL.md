@@ -56,7 +56,7 @@ Every SKILL.md must start with YAML frontmatter between `---` markers.
 
 | Field | Required | Rules |
 |-------|----------|-------|
-| `name` | Yes | Lowercase, hyphens only, 1-64 chars, no reserved words |
+| `name` | Yes | Lowercase, hyphens only, 1-64 chars, no reserved words (`claude`, `anthropic`); not `synced`, `computer-use`, `ship`, `ship-local` or `steward`, which Claude Code skips or replaces |
 | `description` | Yes | WHAT + WHEN pattern, 1-1024 chars |
 
 ### Frontmatter Security
